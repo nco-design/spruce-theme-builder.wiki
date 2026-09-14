@@ -40,3 +40,7 @@ npm install
 ```
 
 Once the process is done, a new folder `node_modules/` should appear at the root of the folder.
+
+## Next
+
+[Build the example theme →](Build-the-example-theme)

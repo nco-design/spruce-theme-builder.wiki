@@ -70,4 +70,7 @@ After completing this example you should find your theme in `build/spruceos/exam
 
 This folder can now be copied on your device's SD card, in the `Themes/` folder.
 
+## Next
+
+[Create your first theme →](Create-your-first-theme)
 

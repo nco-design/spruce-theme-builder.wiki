@@ -39,3 +39,7 @@ You should get an output like this :
 This project uses vector assets. Vector assets can be upscaled in any resolution, their palette can be edited with code which makes them great for UI design.
 In order to work with `.svg` files, you will need an editor. I recommend using [Inkscape](https://inkscape.org/) ; it is free and open-source.
 You can use any other software, as long as they can open `.svg` files and export vector graphics.
+
+## Next
+
+[Install Spruce Theme Builder →](Install-Spruce-Theme-Builder)
